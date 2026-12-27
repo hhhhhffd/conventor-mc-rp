@@ -17,7 +17,7 @@
 
 ## What it is
 
-packconv converts Minecraft Java Edition resource packs between versions 1.7.2 and 26.3, in both directions. It also has a repair mode for badly saved files (PNG, JSON, animations) that old versions tolerated and new ones may reject.
+packconv converts Minecraft Java Edition resource packs between versions 1.7.2 and 26.4.1, in both directions. It also has a repair mode for badly saved files (PNG, JSON, animations) that old versions tolerated and new ones may reject.
 
 It is pure Rust: ZIP and RAR (1.3, 4, 5) archives are unpacked in memory, with no external programs and no C dependencies. The same core runs as an axum HTTP server and as a WebAssembly module in the browser, where the pack is never uploaded.
 
@@ -35,7 +35,7 @@ It is pure Rust: ZIP and RAR (1.3, 4, 5) archives are unpacked in memory, with n
 ```bash
 cargo build --release -p packconv-server    # binary: target/release/packconv
 target/release/packconv                     # listens on 0.0.0.0:8080
-curl --data-binary @pack.rar "http://localhost:8080/convert?to=26.3" -o out.zip
+curl --data-binary @pack.rar "http://localhost:8080/convert?to=26.4.1" -o out.zip
 ```
 
 Browser build (needs the `wasm-bindgen` CLI 0.2.126):

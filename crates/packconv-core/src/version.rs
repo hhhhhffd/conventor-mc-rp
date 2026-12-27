@@ -107,6 +107,8 @@ const RELEASES: &[(Version, PackFormat)] = &[
     (Version(26, 1, 2), PackFormat(84, 0)),
     (Version(26, 2, 0), PackFormat(88, 0)),
     (Version(26, 3, 0), PackFormat(97, 1)),
+    (Version(26, 4, 0), PackFormat(104, 0)),
+    (Version(26, 4, 1), PackFormat(104, 0)),
 ];
 
 pub fn releases() -> impl Iterator<Item = (Version, PackFormat)> {

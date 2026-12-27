@@ -3,7 +3,7 @@ name = "packconv-core"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-description = "Minecraft Java resource pack converter (any version 1.8 - 26.3, both directions)"
+description = "Minecraft Java resource pack converter (any version 1.8 - 26.4.1, both directions)"
 
 [dependencies]
 zip = { version = "9.1", default-features = false, features = ["deflate-flate2-zlib-rs", "deflate64"] }
